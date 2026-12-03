@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "storeName": "antwan-card",
+  "defaultTheme": "dark",
+  "homeColumns": 4,
+  "logoUrl": "",
+  "colors": {
+    "primary": "#7C3AED",
+    "accent": "#8B5CF6",
+    "balance": "#10B981",
+    "background": "#0A0718",
+    "surface": "#120E2B",
+    "card": "#171233",
+    "border": "#2E1E5C",
+    "outline": "#8B5CF6",
+    "text": "#FFFFFF",
+    "muted_text": "#CBD5E1",
+    "button_bg": "#7C3AED",
+    "button_text": "#FFFFFF",
+    "category_title": "#FFFFFF",
+    "product_title": "#FFFFFF",
+    "product_price": "#C4B5FD",
+    "spinner_arc": "#7C3AED",
+    "spinner_gem": "#8B5CF6"
+  },
+  "spinner": {
+    "arcColor": "#7C3AED",
+    "gemColor": "#8B5CF6",
+    "ringTrackColor": "#191436"
+  }
+}
